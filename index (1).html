@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obolachinho</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    background: #FFD600;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  .card {
+    background: #1a2a5e;
+    border-radius: 24px;
+    padding: 48px 40px;
+    max-width: 520px;
+    width: 100%;
+    color: #cdd8ff;
+  }
+  h1 { font-size: 44px; color: #FFD600; margin-bottom: 6px; }
+  .tagline { font-size: 17px; color: #FFD600; font-weight: bold; margin-bottom: 28px; }
+  .bio { font-size: 15px; line-height: 1.9; color: #cdd8ff; margin-bottom: 36px; }
+  .divider { border: none; border-top: 1px solid #2e3f7a; margin: 32px 0; }
+  .section-title { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #8899cc; margin-bottom: 12px; }
+  .privacy { font-size: 14px; line-height: 1.8; color: #aab4d4; text-align: left; }
+  .privacy p { margin-bottom: 10px; }
+  .privacy strong { color: #fff; }
+
+  svg { display: block; margin: 0 auto 28px; }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+  <svg width="110" height="130" viewBox="0 0 110 130">
+    <circle cx="55" cy="55" r="52" fill="#FFD600"/>
+    <circle cx="55" cy="58" r="36" fill="#f5e6b0"/>
+    <circle cx="42" cy="52" r="7" fill="#1a2a5e"/>
+    <circle cx="68" cy="52" r="7" fill="#1a2a5e"/>
+    <circle cx="43" cy="50" r="2.5" fill="#fff"/>
+    <circle cx="69" cy="50" r="2.5" fill="#fff"/>
+    <path d="M42 68 Q55 80 68 68" stroke="#1a2a5e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="38" cy="68" rx="5" ry="3.5" fill="#e8a090"/>
+    <ellipse cx="72" cy="68" rx="5" ry="3.5" fill="#e8a090"/>
+    <rect x="18" y="28" width="74" height="22" rx="11" fill="#1a2a5e"/>
+    <rect x="25" y="24" width="60" height="14" rx="7" fill="#1a2a5e"/>
+    <ellipse cx="55" cy="24" rx="18" ry="5" fill="#1a2a5e"/>
+    <circle cx="55" cy="35" r="7" fill="#FFD600"/>
+    <path d="M51 35 Q55 31 59 35 Q55 39 51 35Z" fill="#1a2a5e"/>
+    <rect x="22" y="95" width="66" height="28" rx="8" fill="#fff"/>
+    <rect x="25" y="88" width="8" height="18" rx="4" fill="#f5e6b0"/>
+    <rect x="77" y="88" width="8" height="18" rx="4" fill="#f5e6b0"/>
+  </svg>
+
+  <h1>Obolachinho</h1>
+  <p class="tagline">O boneco que acha as melhores ofertas antes de você.</p>
+
+  <p class="bio">
+    Oi, eu sou o Obolachinho. Passo o dia inteiro garimpando ofertas e pintando no Pinterest pra você não precisar. Não tenho emprego fixo, mas sou muito dedicado.
+  </p>
+
+  <hr class="divider">
+
+  <p class="section-title">Sobre o app</p>
+  <div class="privacy">
+    <p>O <strong>Obolachinho</strong> é um aplicativo pessoal de automação que publica pins no Pinterest automaticamente.</p>
+    <p>O app acessa apenas os dados necessários da conta Pinterest do titular — como boards e perfil — para realizar as publicações solicitadas.</p>
+    <p><strong>Nenhum dado é compartilhado com terceiros</strong>, vendido ou armazenado em servidores externos.</p>
+    <p>Os tokens de acesso são utilizados exclusivamente durante a execução das automações e não são registrados.</p>
+    <p>Este aplicativo não coleta dados de outros usuários e opera somente em nome do próprio titular da conta.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
